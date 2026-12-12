@@ -11,7 +11,6 @@ It aims to manage student registration, attendance and examination records.
 - Manage examination records
 - Improve college administration
 
-
 ## Team Members
 1. Student Name 1 - Scrum Master
 2. Student Name 2 - Product Owner
